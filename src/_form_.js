@@ -3,7 +3,12 @@
 * prevent the default behaviour of form using e.preventDefault()
 
 
-* 2. use individual state for each input field
-* use single state for all input fields (object state)
+* 2. Controlled Element: use individual state for each input field
 * 
+
+*3. Controlled Element: use single state for all input fields (object state)
+* 
+
+4. Uncontrolled Element: useRef hook to access the value of an input field
 */
+  

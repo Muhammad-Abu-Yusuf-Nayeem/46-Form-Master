@@ -10,8 +10,8 @@ const StatefulForm = () => {
   const handleEmailChange = (event) => {
     console.log(event.target.value);
     setEmail(event.target.value);
-    };
-    
+  };
+
   const handlePassChange = (event) => {
     console.log(event.target.value);
     setPassword(event.target.value);
@@ -24,7 +24,7 @@ const StatefulForm = () => {
         <br />
         <input onChange={handleEmailChange} type="email" name="email" />
         <br />
-        <input onChange={handlePassChange} type="password" name="password" />
+        <input onChange={handlePassChange} type="password" name="password" autoCapitalize="123" />
         <br />
         <input type="submit" value="submit" />
       </form>
