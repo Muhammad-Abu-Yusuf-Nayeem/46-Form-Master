@@ -3,6 +3,7 @@ import { useState } from "react";
 const StatefulForm = () => {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  
   const handleSubmit = (event) => {
     event.preventDefault();
     console.log(email, password);
